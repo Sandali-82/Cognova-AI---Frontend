@@ -73,6 +73,9 @@ export default function DashboardPage() {
         <div className="flex justify-between items-center mb-6">
           <h1 className="text-2xl font-bold text-ink">Cognova AI</h1>
           <div className="flex gap-4 items-center">
+            <Link to="/profile" className="text-sm text-brand-from hover:underline">
+              Profile
+            </Link>
             <Link to="/analytics" className="text-sm text-brand-from hover:underline">
               Analytics
             </Link>
