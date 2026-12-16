@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import axiosClient from '../api/axiosClient'
+import PasswordInput from '../components/PasswordInput'
 import toast from 'react-hot-toast'
 
 export default function SignupPage() {
@@ -72,15 +73,13 @@ export default function SignupPage() {
               onChange={(e) => setEmail(e.target.value)}
               className="w-full bg-app border border-line text-ink placeholder:text-ink-muted rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-brand-to"
             />
-            <input
-              type="password"
+            <PasswordInput
               placeholder="Password"
               value={password1}
               onChange={(e) => setPassword1(e.target.value)}
               className="w-full bg-app border border-line text-ink placeholder:text-ink-muted rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-brand-to"
             />
-            <input
-              type="password"
+            <PasswordInput
               placeholder="Confirm Password"
               value={password2}
               onChange={(e) => setPassword2(e.target.value)}
