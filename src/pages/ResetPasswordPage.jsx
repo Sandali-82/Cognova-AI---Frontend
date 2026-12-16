@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import axiosClient from '../api/axiosClient'
+import PasswordInput from '../components/PasswordInput'
 import toast from 'react-hot-toast'
 
 export default function ResetPasswordPage() {
@@ -64,16 +65,14 @@ export default function ResetPasswordPage() {
           {error && <p className="text-danger text-sm mb-4">{error}</p>}
 
           <form onSubmit={handleSubmit} className="space-y-3 mb-4">
-            <input
-              type="password"
+            <PasswordInput
               placeholder="New password"
               autoComplete="new-password"
               value={password1}
               onChange={(e) => setPassword1(e.target.value)}
               className="w-full bg-app border border-line text-ink placeholder:text-ink-muted rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-brand-to"
             />
-            <input
-              type="password"
+            <PasswordInput
               placeholder="Confirm new password"
               autoComplete="new-password"
               value={password2}
